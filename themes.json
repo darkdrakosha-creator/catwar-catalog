@@ -1,1 +1,22 @@
-
+const THEMES = [
+    {
+      id: 'neon',
+      title: 'Неон',
+      thumb: thumbSvg('#DC143C', '#8B0000', 'Неон'),
+      snippets: [
+        { label: 'Изображение широкое, справа', code: '[layer x=3.3 y=0.3 w=31.1 h=3.94 z=1 r=0 color=#ffffff borderw=4 borderc=#ff0000][/layer]' },
+        { label: 'Абзац',     code: '[color=#cfd3ff]Текст абзаца[/color]' },
+        { label: 'Разделитель', code: '[center]— — —[/center]' },
+      ],
+    },
+    {
+      id: 'demo-sun',
+      title: 'Рассвет (пример)',
+      thumb: thumbSvg('#ff9a44', '#ffd86f', 'Рассвет'),
+      snippets: [
+        { label: 'Заголовок', code: '[center][b][color=#7a3b00]Заголовок[/color][/b][/center]' },
+        { label: 'Абзац',     code: '[color=#5c3a14]Текст абзаца[/color]' },
+        { label: 'Ссылка',    code: '[url=https://catwar.net/]Ссылка[/url]' },
+      ],
+    },
+  ];
