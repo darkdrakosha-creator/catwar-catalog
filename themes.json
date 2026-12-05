@@ -4,7 +4,7 @@
     "title": "НЕОН",
     "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon.png",
     "snippets": [
-      { "label": "Заголовок", "code": "[center][b]Заголовок[/b][/center]" },
+      { "label": "Заголовок", "code": "snippets/night-block1.txt" },
       { "label": "Большой блок", "file": "snippets/night-block.txt" }
     ]
   }
