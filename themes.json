@@ -2,7 +2,7 @@ const THEMES = [
   {
     id: 'night',
     title: 'Ночь',
-    thumb: thumbSvg('#1b1f3b', '#5a3e8c', 'Ночь'),   // функцию можно использовать
+    thumb: thumbSvg('#1b1f3b', '#5a3e8c', 'Ночь'),  
     snippets: [
       { label: 'Заголовок', code: '[layer x=3.3 y=0.3 w=31.1 h=3.94 z=1 r=0 color=#ffffff borderw=4 borderc=#ff0000][/layer]
 [layer x=6.3 y=0.5 w=25.41 h=3.56 z=2 r=0 color=#ffffff size=16 font=Gabriola][size=20][i][b]И[/b][/i][/size] МЯ [ID]
@@ -19,7 +19,7 @@ const THEMES = [
 [/layer]' },
       { label: 'Блок', code: `[canvas]
 многострочный код
-без экранирования[/canvas]` },   // обратные кавычки — переносы строк как есть
+без экранирования[/canvas]` },   
     ],
   },
 ];
