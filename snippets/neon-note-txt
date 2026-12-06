@@ -1,0 +1,22 @@
+[layer x=3.36 y=0.33 w=32.87 h=3.09 z=1 r=0 color=#ffffff borderw=4 borders=solid borderc=#ff0000][/layer]
+[layer x=39.43 y=0.33 w=56.8 h=3.09 z=21 r=0 color=#ffffff borderw=4 borders=solid borderc=#ff0000][/layer]
+[layer x=42.58 y=0.61 w=25.25 h=1.6 z=22 r=0 color=#ffffff size=16 font=Gabriola]ХУДОЖНИКИ:
+1 часть: [url=ССЫЛКА]ИМЯ[/url]
+2 часть: [url=ССЫЛКА]ИМЯ[/url], [url=ССЫЛКА]ИМЯ[/url]
+шапка: [url=ССЫЛКА]ИМЯ[/url]
+подарки: [url=ССЫЛКА]ИМЯ[/url]
+[/layer]
+[layer x=6.12 y=0.61 w=27.31 h=2.48 z=27 r=0][img]https://i.pinimg.com/736x/3f/ed/db/3feddb527febf7b8ee59959cd6d41f60.jpg[/img][/layer]
+[layer x=69.98 y=0.61 w=25.25 h=1.6 z=28 r=0 color=#ffffff size=16 font=Gabriola]ПИСАТЕЛИ:
+1 часть: [url=ССЫЛКА]ИМЯ[/url]
+2 часть: [url=ССЫЛКА]ИМЯ[/url]
+подарки: [url=ССЫЛКА]ИМЯ[/url]
+[/layer]
+[layer x=69.98 y=2 w=25.25 h=1.1 z=29 r=0 color=#ffffff size=16 font=Gabriola]ТЕХ ЧАСТЬ:
+поздравления: [url=ССЫЛКА]ИМЯ[/url]
+идея: [url=ССЫЛКА]ИМЯ[/url]
+код: [url=ССЫЛКА]ИМЯ[/url]
+[/layer]
+[layer x=42.58 y=2.21 w=25.25 h=0.88 z=30 r=0 color=#ffffff size=16 font=Gabriola]РЕДАКТОРЫ:
+[url=ССЫЛКА]ИМЯ[/url]
+[url=ССЫЛКА]ИМЯ[/url][/layer]
