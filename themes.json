@@ -10,25 +10,25 @@
         "section": "1 часть",
         "label": "Широкое изображение, справа",
         "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon-wide-right.png",
-        "file": "snippets/neon-wide-right-txt"
+        "file": "snippets/neon-wide-right.txt"
       },
       {
         "section": "1 часть",
         "label": "Длинное изображение, справа",
         "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon-long-right.png",
-        "file": "snippets/neon-long-right-txt"
+        "file": "snippets/neon-long-right.txt"
       },
       {
         "section": "1 часть",
         "label": "Квадратное изображение, справа",
         "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon-wide-right.png",
-        "file": "snippets/neon-square-right-txt"
+        "file": "snippets/neon-square-right.txt"
       },
       {
         "section": "Сноска авторов",
         "label": "Сноска",
         "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon-wide-right.png",
-        "file": "snippets/neon-note-txt"
+        "file": "snippets/neon-note.txt"
       }
     ]
   }
