@@ -10,23 +10,25 @@
         "section": "1 часть",
         "label": "Широкое изображение, справа",
         "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon-wide-right.png",
-        "code": "[layer x=3.3 y=0.3 w=31.1 h=3.94 z=1 r=0 color=#ffffff borderw=4 borderc=#ff0000][/layer]"
+        "file": "snippets/neon.wide.right.txt"
       },
       {
         "section": "1 часть",
-        "label": "Заголовок",
-        "code": "[center][b]Заголовок[/b][/center]"
+        "label": "Длинное изображение, справа",
+        "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon-long-right.png",
+        "file": "snippets/neon.long.right.txt"
       },
       {
-        "section": "2 часть",
-        "label": "Большой блок",
-        "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon-block.png",
-        "file": "snippets/night-block.txt"
+        "section": "1 часть",
+        "label": "Квадратное изображение, справа",
+        "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon-wide-right.png",
+        "file": "snippets/neon.square.right.txt"
       },
       {
         "section": "Сноска авторов",
-        "label": "Подпись",
-        "code": "[center]Автор дизайна: ...[/center]"
+        "label": "Сноска",
+        "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon-wide-right.png",
+        "file": "snippets/neon.note.txt"
       }
     ]
   }
