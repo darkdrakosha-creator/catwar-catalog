@@ -21,13 +21,13 @@
       {
         "section": "1 часть",
         "label": "Квадратное изображение, справа",
-        "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon-wide-right.png",
+        "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon-square-right.png",
         "file": "snippets/neon-square-right.txt"
       },
       {
         "section": "Сноска авторов",
         "label": "Сноска",
-        "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon-wide-right.png",
+        "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon-note.png",
         "file": "snippets/neon-note.txt"
       }
     ]
