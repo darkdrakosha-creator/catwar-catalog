@@ -2,10 +2,32 @@
   {
     "id": "neon",
     "title": "НЕОН",
+    "category": "Красный",
     "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon.png",
+    "canvas": "bgrf=#000000",
     "snippets": [
-      { "label": "Заголовок", "code": "snippets/night-block1.txt" },
-      { "label": "Большой блок", "file": "snippets/night-block.txt" }
+      {
+        "section": "1 часть",
+        "label": "Широкое изображение, справа",
+        "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon-wide-right.png",
+        "code": "[layer x=3.3 y=0.3 w=31.1 h=3.94 z=1 r=0 color=#ffffff borderw=4 borderc=#ff0000][/layer]"
+      },
+      {
+        "section": "1 часть",
+        "label": "Заголовок",
+        "code": "[center][b]Заголовок[/b][/center]"
+      },
+      {
+        "section": "2 часть",
+        "label": "Большой блок",
+        "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon-block.png",
+        "file": "snippets/night-block.txt"
+      },
+      {
+        "section": "Сноска авторов",
+        "label": "Подпись",
+        "code": "[center]Автор дизайна: ...[/center]"
+      }
     ]
   }
 ]
