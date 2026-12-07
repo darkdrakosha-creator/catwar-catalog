@@ -7,20 +7,20 @@
     "canvas": "bgrf=#000000",
     "snippets": [
       {
-        "section": "1 часть",
-        "label": "Широкое изображение, справа",
+        "section": "Изображение справа",
+        "label": "Широкое",
         "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon-wide-right.png",
         "file": "snippets/neon-wide-right.txt"
       },
       {
-        "section": "1 часть",
-        "label": "Длинное изображение, справа",
+        "section": "Изображение справа",
+        "label": "Длинное",
         "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon-long-right.png",
         "file": "snippets/neon-long-right.txt"
       },
       {
-        "section": "1 часть",
-        "label": "Квадратное изображение, справа",
+        "section": "Изображение справа",
+        "label": "Квадратное",
         "thumb": "https://raw.githubusercontent.com/darkdrakosha-creator/catwar-catalog/main/thumbs/neon-square-right.png",
         "file": "snippets/neon-square-right.txt"
       },
